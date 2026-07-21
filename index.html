@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        button{
+            cursor: pointer;
+        }
+        nav{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+        }
+        nav img{
+            width: 190px;
+            height: 90px;
+        }
+        #navopation{
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            /*line-height: 0px; */
+                 }
+        #navopation li a{
+            text-decoration: none;
+            color: #000;
+            text-transform: capitalize;
+            font-size: 20px;
+            font-family: "home", sans-serif;
+            
+        }
+        #btn01,#btn02{
+            padding: 10px 10px;
+            font-size: 20px;
+            border-radius: 10px;
+            background-color: transparent;
+            border: 2px solid black;
+            text-transform: capitalize;
+            font-weight: 500;
+
+
+        }
+        @font-face {
+            font-family: "home";
+            src: url("./notyourcollege.com_sheryians_nyc_fonnts.com-kapraneuepro-semibolditalicexpanded.woff2_Archive\ [26-07-21\ 12-21-03].har") format("truetype");
+        }
+        #btn02{
+            background-color: #ffd600;
+        }
+
+        #text{
+            width: 550px;
+        }
+        #heroimage{
+            width: 600px;
+            height: 450px;
+        }
+        #main{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+        }
+        #text01{
+            font-family: "home", sans-serif;
+            text-transform: uppercase;
+            font-style: italic;
+            transform: skewX(30deg);   
+         }
+         #imag02{
+            width: 160px;
+
+         }
+         #text02{
+            font-size: 100px;
+            font-weight: bolder;
+            color: #000;
+            font-family: "collage", sans-serif;
+            font-style:italic ; 
+            /*line-height: 0px; */
+
+         }
+         #text03{
+            font-size: 90px;
+            font-weight: bolder;
+            color: #0037ff;
+            text-transform: uppercase;
+            font-style:italic ; 
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            /*line-height: 0px; */
+
+            
+
+         }
+         #text04{
+            font-size: 20px;
+            font-style:300 ;
+         }
+         .newcolor{
+            background-color: #ffd600;
+         }
+         #text04{
+            font-family: "07", sans-serif;
+
+            
+         }
+         @font-face {
+            font-family: "collage";
+            src: url("./notyourcollege.com_sheryians_nyc_fonnts.com-kapraneuepro-semibolditalicexpanded.woff2_Archive\ [26-07-21\ 12-51-19].har") format("truetype");
+        }
+        @font-face {
+            font-family: "03";
+            src: url("./03.har") format("truetype");
+        }
+        @font-face {
+            font-family: "04";
+            src: url("./04.har") format("truetype");
+        }
+        @font-face {
+            font-family: "05";
+            src: url("./05.har") format("truetype");
+        }
+        @font-face {
+            font-family: "06";
+            src: url("./06.har") format("truetype");
+        }
+        @font-face {
+            font-family: "07";
+            src: url("./07.har") format("truetype");
+        }
+        #btn03{
+            background-color: #ffd600;
+        }
+        #btn03,#btn04{
+            padding: 10px 10px;
+            font-weight: bolder;
+            font-size: 24px;
+
+            border-radius: 10px;
+            text-transform: capitalize;
+            border: none;
+            margin-left: 30px;
+            
+        }
+        #btn04{
+            background-color: transparent;
+            border: 2px solid black;
+            border-radius: 10px 0px 0px 10px;
+
+
+        }
+        #conter{
+            background: blue;
+            padding: 10px 20px;
+            border-radius: 0px 10px 10px 0px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+        #conter i{
+            font-size: 20px;
+        }
+        #pra01{
+            width: 300px;
+            background: #ffd600;
+            font-size: 25px;
+            text-transform: capitalize;
+            text-align: center;
+            margin-top: 20px;
+            border-radius: 10px;
+            padding: 7px;
+        }
+        #icon{
+            width: 50px;
+            position: relative;
+            top: -10px;
+        }
+        .set{
+            width: 360px;
+            margin: auto;
+            display: flex;
+            margin-top: 20px;
+            
+        }
+        #icon02{
+            width: 200px;
+            height: 200px;
+        }
+        #icon03{
+            width: 120px;
+            height: 120px;
+        }
+        .paras{
+            font-size: 45px;
+            font-weight: bolder;
+            text-transform: uppercase;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            /*line-height: 0px; */
+        }
+#text05{
+    color: #0037ff;
+
+
+}
+.paras2{
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.bold{
+    background-color: #ffd600;
+}
+#parant{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+
+}
+.chlid{
+    width: 550px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 5px 5px 10px 5px black;
+    border-radius: 10px;
+    text-transform: capitalize;
+}
+.count{
+    background-color: #0037ff;
+    padding: 10px;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bolder;
+    border-radius: 10px;
+}
+.target{
+    font-weight: bolder;
+    font-family: "collage", sans-serif;
+}
+.descripsan{
+    font-family: "collage", sans-serif;
+    color: #0037ff;
+    font-weight: bolder;
+            /*line-height: 0px; */
+        }
+.titles{
+font-size: 20px;
+text-transform: capitalize;
+}
+.imged{
+    width: 200px;
+    height: 200px;
+}
+#icon04{
+    width: 100px;
+}
+#op{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#para2{
+    font-family: "Comic Sans MS", "Comic Relief", cursive, sans-serif;
+        font-style: italic;
+}
+.comic-relief-regular {
+    font-family: "Comic Relief", system-ui;
+    font-weight: 700;
+    font-style: italic;
+    
+  }
+  .sets{
+    display: flex;
+  }
+.parased{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-size: 50px;
+    font-weight: bolder;
+            /*line-height: 0px; */
+            font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.texts{
+    text-align: center;
+    position: relative;
+    top: -10px;
+}
+#ss{
+    color: #0037ff;
+            /*line-height: 0px; */
+        }
+#new{
+    width: 140px;
+}
+.cours01{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+}
+.t1{
+    font-size: 30px;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.t2{
+    font-size: 30px;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #0037ff;
+            /*line-height: 0px; */
+        }
+.t3{
+    font-weight: bolder;
+}
+.t4{
+    color: gray;
+}
+.t5{
+    color: gray;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.copanyicon{
+    width: 25px;
+    height: 25px;
+    box-shadow: 4px 4px 10px black;
+    border-radius: 5px;
+}
+.ch{
+    width: 350px;
+    padding: 10px;
+    box-shadow: 6px 6px 10px 5px black;
+    border-radius: 10px;
+}
+.dd{
+    display: flex;
+    gap: 15px;
+}
+#baner{
+    background: #ffd600;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+#btn07{
+    padding: 10px 10px;
+    font-weight: bolder;
+    font-size: 24px;
+    background-color: #0037ff;
+    border-radius: 10px;
+    text-transform: capitalize;
+    border: none;
+    margin-left: 30px;
+    color: aliceblue;
+    
+}
+#pps{
+    font-size: 30px;
+}
+
+.sets{
+    width: 360px;
+    margin: auto;
+    display: flex;
+    margin-top: 20px;
+    
+}
+#info{
+    font-size: 20px;
+    text-transform: capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.im{
+    width: 400px;
+}
+.imss{
+    width: 180px;
+    height: 120px;
+}
+#paraesss{
+    width: 373px;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.happy{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#sideimage{
+    width: 100%;
+}
+.dds{
+    width: 300px;
+}
+.ig{
+    width: 700px;
+    height: 500px;
+}
+.df{
+    display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+align-items: center;
+}
+.s1{
+    width: 180px;
+    height: 300px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 10px;
+}
+.s1 p{
+    text-transform: capitalize;
+}
+.imageicons{
+    width: 150px;
+    height: 150px;
+}
+.newdiv{
+    display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+align-items: center;
+gap: 5px;
+width: 438px;
+}
+.pps{
+    font-size: 20px;
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+
+.iconss i{
+    font-size: 80px;
+    background-color: #d0dbff;
+    padding: 20px;
+    border-radius: 10px;
+}
+.first{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+
+}
+.p{
+    font-size: 40px;
+    font-weight: bolder;
+    color: #0037ff;
+}
+.psss{
+    font-weight: bolder;
+    font-size: 20px;
+            /*line-height: 0px; */
+        }
+#btn2{
+    padding: 10px 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 2px solid rgb(15, 15, 15);
+    text-transform: capitalize;
+    font-weight: 500;
+    background-color: #0037ff;
+    color: #d0dbff;
+}
+.hay{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f5f7ff;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.ii{
+    width: 200px;
+}
+.ii img{
+    width: 100%;
+    height: 100%;
+}
+.lock{
+    width: 300px;
+    height: 100%;
+}
+.parnts{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+@media (max-width:600px ) {
+    .ig{
+        width: 300px;
+    }
+    #text02{
+        font-size: 70px;
+    }
+    #text02,#text03{
+        line-height: 2lh;
+    }
+    .paras{
+        line-height: 2lh;
+    }
+    .parased{
+        line-height: 2lh;
+    }
+}
+#king{
+    width: 100px;
+    height: 100px;
+}
+.setes{
+display: flex;
+margin-top: 20px;
+}
+.pks{
+color: #0037ff;
+font-size: 25px;
+text-transform: capitalize;
+text-align: center;
+margin-top: 20px;
+border-radius: 10px;
+padding: 7px;
+background-color: #d0dbff;
+}
+.imges{
+    width: 80px;
+    height: 80px;
+}
+.ppp{
+    width: 350px;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+}
+.kp{
+    width: 530px;
+}
+.kpra{
+    text-transform: capitalize;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight: bolder;
+            /*line-height: 0px; */
+
+}
+.firsts{
+    width: 600px;
+}
+.sec,.trs,.prss{
+    width: 200px;
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <img src="https://px.pixxo.io/sheryians/nyc/nyclogo.png" alt="">
+        <ul id="navopation">
+            <li><a href="">home</a></li>
+            <li><a href="">beyond sigma</a></li>
+        </ul>
+        <div id="btn">
+            <button id="btn01">login</button>
+            <button id="btn02">join discord server <i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+        </div>
+    </nav>
+
+    <section>
+        <div id="main">
+            <div id="text">
+                <p id="text01">FOR FIRST-YEAR STUDENTS </p>
+                <img src="https://px.pixxo.io/sheryians/nyc/underline.png" alt="" id="imag02">
+                <h2 id="text02">NOT YOUR</h2>
+                <h2 id="text03">COLLEGE.</h2>
+                <h3 id="text04">Bulid <span class="newcolor">real skils</span>,<span class="newcolor">real project</span> ,and <span class="newcolor">real momentum</span> before everyone else catches up.
+                </h3>
+            </div>
+            <img src="https://px.pixxo.io/sheryians/nyc/nychero3.png
+            " alt="" id="heroimage">
+
+        </div>
+
+        <div style="display: flex;flex-wrap:wrap ;">
+            <button id="btn03">explore courses <i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+            <div style="display: flex;flex-wrap: wrap;">
+                <button id="btn04">join discord server 
+                </button>
+                <div id="conter"><i class="fa-solid fa-bolt" style="color: rgb(232, 237, 240);"></i></i></div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="set">
+            <p id="pra01">why students join nyc</p>
+        <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+        </div>
+        <div style="display: flex; flex-wrap: wrap;justify-content: space-around; align-items: center;">
+            <img src="https://px.pixxo.io/sheryians/nyc/notjustanothercourse.png" alt="" id="icon02">
+            <div>
+                <p class="paras">college gives you a degree </p>
+                <p class="paras">we help you <span id="text05">build momentum</span></p>
+                <p class="paras2">learn the skills, mindset. and network that <span class="bold">actually</span> move you ahead early.</p>
+            </div>
+            <img src="https://px.pixxo.io/sheryians/nyc/roundArrow.png" alt="" id="icon03">
+        </div>
+    </section>
+
+    <section>
+        <div id="parant">
+            <div class="chlid">
+                <div class="textess">
+                    <span class="count">
+                        01
+                    </span>
+                    <p class="target">BUILD </p>
+                    <p class="descripsan"> REAL PROJECTS</p>
+                    <p class="titles">stop consuming only start building.</p>
+                </div>
+                <div class="imgess">
+                    <img src="https://px.pixxo.io/sheryians/nyc/Object.png" alt="" class="imged">
+                </div>
+
+            </div>
+
+            <div class="chlid">
+                <div class="textess">
+                    <span class="count">
+                        02
+                    </span>
+                    <p class="target">Find  </p>
+                    <p class="descripsan">REAL PROJECTS
+                    </p>
+                    <p class="titles">surround yourself with people who actually want more.</p>
+                </div>
+                <div class="imgess">
+                    <img src="https://px.pixxo.io/sheryians/nyc/image 588254998.png" alt="" class="imged">
+                </div>
+
+            </div>
+
+            <div class="chlid">
+                <div class="textess">
+                    <span class="count">
+                        03
+                    </span>
+                    <p class="target">Start  </p>
+                    <p class="descripsan"> Earlier</p>
+                    <p class="titles">most student wait till final year.</p>
+                </div>
+                <div class="imgess">
+                    <img src="https://px.pixxo.io/sheryians/nyc/image 588255000.png" alt="" class="imged">
+                </div>
+
+            </div>
+
+            <div class="chlid">
+                <div class="textess">
+                    <span class="count">
+                        04
+                    </span>
+                    <p class="target">get  </p>
+                    <p class="descripsan">direction</p>
+                    <p class="titles">no more random tutorials and confusion.</p>
+                </div>
+                <div class="imgess">
+                    <img src="https://px.pixxo.io/sheryians/nyc/image 588255001.png" alt="" class="imged">
+                </div>
+
+            </div>
+
+            
+    </section>
+
+    <section>
+        <div style="margin-top: 50px;" id="op">
+           <div style="display: flex;">
+            <img src="./image/Screenshot 2026-07-21 at 14-25-59 NYC - Not Your College.png" alt="" id="icon04">
+            <div class="para2">
+                <p class="comic-relief-regular">THE STUDENTS WINNING EARLY ARE </p>
+            <p class="comic-relief-regular"> <span> NOT WAITING</span>  FOR COLLEGE TO TEACH THEM EVERYTHING.
+            </p>
+            </div>
+           </div>
+            <div class="sets">
+                <p id="pra01">why students join nyc</p>
+            <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div style="margin-top: 70px;">
+            <div class="set">
+                <p id="pra01">Start Your Journey.</p>
+            <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+            </div>
+            <div class="texts">
+                <p class="parased">Become <span id="ss"> more than</span></p>
+            <p class="parased">a graduate. </p>
+            <p class="parase">explore paths that helps you build skills, status, opportunities, and Real-world momentum.</p>
+            <img src="https://px.pixxo.io/sheryians/nyc/underline.png" alt="" id="new">
+
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-around; align-items: center;gap: 20px;">
+            <div  class="ch">
+                <img src="https://px.pixxo.io/sheryians/nyc/cards/card01.png" alt="" class="cours01">
+                <p class="t1">FULL STACK</p>
+                <p class="t2">DEVELOPER</p>
+                <p class="t3">Stop Consuming Only Start Shipping.</p>
+                <p class="t4">Build And Deploy Real Products, End-To-End.</p>
+                <p class="t5">TECH STACK</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/react.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/next.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/javascript.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/mongodb.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/postgrace.png" alt="" class="copanyicon">
+    
+                </div>
+                <p class="t5">HIRING AT</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/razorpay.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/flipkart.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/zomato.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/infosys.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/swiggy.png" alt="" class="copanyicon">
+                </div>
+            </div>
+    
+    
+    
+            <div  class="ch">
+                <img src="https://px.pixxo.io/sheryians/nyc/cards/card02.png" alt="" class="cours01">
+                <p class="t1">AI / ML</p>
+                <p class="t2" style="color: rgb(171, 124, 215);">ENGINEER</p>
+                <p class="t3">Don't Just Use AI. Build It.</p>
+                <p class="t4">Train, Fine-Tune And Ship Intelligent Systems.</p>
+                <p class="t5">TECH STACK</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/python.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/pytorch.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/tensorflowicon.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/huggingface.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/openai.png" alt="" class="copanyicon">
+    
+                </div>
+                <p class="t5">HIRING AT</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/google.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/microsoft.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/nvidia.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/gemini.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/unknown02.png" alt="" class="copanyicon">
+                </div>
+            </div>
+    
+    
+            <div class="ch">
+                <img src="https://px.pixxo.io/sheryians/nyc/cards/card03.png" alt="" class="cours01">
+                <p class="t1">DATA</p>
+                <p class="t2" style="color: rgb(138, 194, 138);">ENGINEER</p>
+                <p class="t3">Power Every AI With Clean Data.</p>
+                <p class="t4">Build The Pipelines That Move The World's Data.</p>
+                <p class="t5">TECH STACK</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/react.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/next.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/javascript.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/mongodb.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/postgrace.png" alt="" class="copanyicon">
+    
+                </div>
+                <p class="t5">HIRING AT</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/razorpay.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/flipkart.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/zomato.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/infosys.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/swiggy.png" alt="" class="copanyicon">
+                </div>
+            </div>
+    
+    
+            <div class="ch">
+                <img src="https://px.pixxo.io/sheryians/nyc/cards/card01.png" alt="" class="cours01">
+                <p class="t1">DATA SCIENTIST</p>
+                <p class="t2" style="color: rgb(212, 148, 29);">/ ANALYST</p>
+                <p class="t3">Turn Raw Data Into Decisions.</p>
+                <p class="t4">Find The Story Hidden Inside The Numbers.</p>
+                <p class="t5">TECH STACK</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/react.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/next.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/javascript.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/mongodb.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/postgrace.png" alt="" class="copanyicon">
+    
+                </div>
+                <p class="t5">HIRING AT</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/razorpay.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/flipkart.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/zomato.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/infosys.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/swiggy.png" alt="" class="copanyicon">
+                </div>
+            </div>
+    
+            <div class="ch">
+                <img src="https://px.pixxo.io/sheryians/nyc/cards/card01.png" alt="" class="cours01">
+                <p class="t1">CLOUD & DEVOPS</p>
+                <p class="t2" style="color: #0037ff;">ENGINEER</p>
+                <p class="t3">Ship Fast. Scale Without Fear.</p>
+                <p class="t4">Run Apps That Millions Can Hit At Once.</p>
+                <p class="t5">TECH STACK</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/react.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/next.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/javascript.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/mongodb.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/postgrace.png" alt="" class="copanyicon">
+    
+                </div>
+                <p class="t5">HIRING AT</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/razorpay.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/flipkart.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/zomato.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/infosys.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/swiggy.png" alt="" class="copanyicon">
+                </div>
+            </div>
+    
+            <div class="ch">
+                <img src="https://px.pixxo.io/sheryians/nyc/cards/card01.png" alt="" class="cours01">
+                <p class="t1">CYBERSECURITY</p>
+                <p class="t2" style="color: red;">ENGINEER</p>
+                <p class="t3">Break It Before They Do.</p>
+                <p class="t4">Defend the systems everyone depends on.</p>
+                <p class="t5">TECH STACK</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/react.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/next.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/javascript.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/mongodb.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/postgrace.png" alt="" class="copanyicon">
+    
+                </div>
+                <p class="t5">HIRING AT</p>
+                <div class="dd">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/razorpay.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/flipkart.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/zomato.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/infosys.png" alt="" class="copanyicon">
+                    <img src="https://px.pixxo.io/sheryians/nyc/cards/companylogo/swiggy.png" alt="" class="copanyicon">
+                </div>
+            </div>
+    
+    
+            
+        </div>
+    </section>
+
+    <section>
+        <div id="baner">
+            <img src="https://px.pixxo.io/sheryians/nyc/learnfrom/future.png" alt="" width="380px">
+            <p class="comic-relief-regular" id="pps">THE FUTURE BELONGS TO STUDENTS WHO <span style="color: #0037ff;"> BUILD EARLY.</span> 
+                <button id="btn07">explore courses <i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+
+            </p>
+
+        </div>
+    </section>
+
+    <section>
+        <div style="margin-top: 70px;">
+            <div class="sets" >
+                <p id="pra01">old system isn’t built for new era</p>
+            <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+            </div>
+            <div class="texts">
+                <p class="paras" style="font-style: italic;">Prepare for  <span id="ss">Momentum</span></p>
+            <p class="paras" style="font-style: italic;">not exams. </p>
+            <p id="info">degrees matter but in today’s world,<span style="background-color: #ffd600;"> skills, proof of work </span>, And <span style="background-color: #ffd600;"> execution </span> matter more.</p>
+
+            </div>
+            <div style="display: flex;flex-wrap: wrap;justify-content: space-around;align-items: center;">
+                <img src="https://px.pixxo.io/sheryians/nyc/learnfrom/tradition.png" alt="" class="im">
+                <img src="https://px.pixxo.io/sheryians/nyc/nycpath.png" alt="" class="im">
+            </div>
+        </div>
+    </section>
+
+    <section>
+       <div class='happy'>
+        <img src="https://px.pixxo.io/sheryians/nyc/learnfrom/globe.png" alt="" class="imss">
+        <p id="paraesss" class="comic-relief-regular">the students winning ARE LEARNING <span style="color: #0037ff;">BEYOND CLASSROOMS. </span>
+        </p>
+        <button id="btn03" style="text-transform: uppercase;">join the moment<i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+        <div class="dds">        <img src="./image/Screenshot 2026-07-21 at 16-36-35 NYC - Not Your College.png" alt="" id="sideimage">
+        </div>
+       </div>
+    </section>
+
+    <section>
+         <div style="margin-top: 70px;">
+            <div class="sets" >
+                <p id="pra01">not learning alone anymore</p>
+            <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+            </div>
+            <div class="texts">
+                <p class="paras" style="font-style: italic;">Be Around people who</p>
+            <p id="ss" style="font-style: italic; font-size: 45px;text-transform: uppercase;">think big.</p>
+            <p id="info">join a community of builder, creator, developer and ambitious students growing together.</p>
+
+            </div>
+            
+        </div>
+    </section>
+    
+    <div class="df">
+        <img src="https://px.pixxo.io/sheryians/nyc/wantmorepng.png" alt="" class="ig">
+        <div class="newdiv">
+            <div class="s1">
+            <img src="https://px.pixxo.io/sheryians/nyc/actuallywantmore/actuallwantmore1.png" alt="" class="imageicons">
+            <p class="pps">daily build sessions</p>
+            <p>build consistently with others ship more. learn faster.</p>
+            </div>
+
+            <div class="s1">
+                <img src="https://px.pixxo.io/sheryians/nyc/actuallywantmore/actuallywantmore2.png" alt="" class="imageicons">
+                <p class="pps">hackathons & challenge </p>
+                <p>compete collaborate and win exciting prizes.</p>
+                </div>
+
+                <div class="s1">
+                    <img src="https://px.pixxo.io/sheryians/nyc/actuallywantmore/actuallywantmore3.png" alt="" class="imageicons">
+                    <p class="pps">student networking</p>
+                    <p>meet ambitious peers, find collaborations, and grow your circle.</p>
+                    </div>
+
+
+                    <div class="s1">
+                        <img src="https://px.pixxo.io/sheryians/nyc/actuallywantmore/actuallywantmore4.png" alt="" class="imageicons">
+                        <p class="pps">accountability</p>
+                        <p>get guidance, stay accountable, and level up with the right people.</p>
+                        </div>
+        </div>
+    </div>
+
+    <div class="hay">
+        <div class="first">
+            <div class="iconss">
+                <i class="fa-solid fa-users" style="color: #0037ff;"></i>
+            </div>
+            <div class="texts">
+                <p class="p">3,200+</p>
+                <p class="psss">ACTIVE STUDENTS</p>
+            </div>
+        </div>
+
+        <div class="first">
+            <div class="iconss">
+                <i class="fa-solid fa-envelope" style="color: rgb(138, 229, 76);"></i>
+            </div>
+            <div class="texts">
+                <p class="p">500+</p>
+                <p class="psss">DAILY MESSAGES</p>
+            </div>
+        </div>
+        <div class="ii">
+            <img src="./image/Screenshot 2026-07-21 at 18-07-22 NYC - Not Your College.png" alt="">
+        </div>
+        <button id="btn2">join discord server <i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+
+    
+       
+    </div>
+
+    <section>
+        <div style="margin-top: 70px;">
+           <div class="sets" >
+               <p id="pra01">pick your path</p>
+           <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+           </div>
+           <div class="texts">
+               <p class="paras" style="font-style: italic;">Start with what </p>
+           <p id="ss" style="font-style: italic; font-size: 45px;text-transform: uppercase;            /* line hite*/
+           ">excites you.</p>
+           <p id="info" style="font-size: 20px;            /* line hite*/
+           ">whether you want to build apps, explore AI, freelance, or become placement-ready - </p>
+           <span class="newcolor" style="font-size: 20px;"> there’s a path for you.</span>
+
+           </div>
+           
+       </div>
+       <div class="parnts">
+        <img src="./image/Screenshot 2026-07-21 at 18-20-14 NYC - Not Your College.png" alt="" class="lock">
+        <img src="./image/Screenshot 2026-07-21 at 18-20-21 NYC - Not Your College.png" alt="" class="lock">
+        <img src="./image/Screenshot 2026-07-21 at 18-20-25 NYC - Not Your College.png" alt="" class="lock">
+        <img src="./image/Screenshot 2026-07-21 at 18-20-29 NYC - Not Your College.png" alt="" class="lock">
+       </div>
+   </section>
+   
+   <div style="display: flex; flex-wrap: wrap; justify-content: space-around;align-items: center;margin-top: 20px;">
+    <img src="./image/Screenshot 2026-07-21 at 19-10-45 NYC - Not Your College.png" alt="" id="king">
+    <p class="comic-relief-regular" id="pps">DON’T WAIT TILL FINAL YEAR <span style="color: #0037ff;">TO GET SERIOUS.</span> </p>
+    <button id="btn07">explore courses <i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+   </div>
+
+
+   <div style="margin-left: 20px;">
+    <div class="setes">
+        <p class="pks">real students. real momentum</p>
+    <img src="https://px.pixxo.io/sheryians/nyc/headinghighlight.png" alt="" id="icon">
+    </div>
+    <h2 class="paras">students are already </h2>
+    <h2 class="paras">Building <span style="color: #0037ff;">cool things here</span></h2>
+    <h3>from projects and internship to hackathons and communities </h3>
+    <h3 style="line-height: 0.5;">students are <span style="background-color: #ffd600;"> starting early and standing out.</span></h3>
+    <div>
+        <img src="https://px.pixxo.io/sheryians/nyc/socialNyc.png" alt="" width="100%" height="100%">
+
+    </div>
+   </div>
+
+   <div style="display:flex ;flex-wrap: wrap;justify-content: space-around;align-items: center;">
+    <div class="imges">
+        <img src="./image/Screenshot 2026-07-22 at 02-29-55 NYC - Not Your College.png" alt="" width="100%" height="100%">
+    </div>
+    <p class="ppp">STUDENT WHO <span style="color: #0037ff;">START EARLY </span> BUILD DIFFERENT CONFIDENCE</p>
+    <div class="kp">
+        <img src="./image/Screenshot 2026-07-22 at 02-30-08 NYC - Not Your College.png" alt="" width="100%" height="100%">
+    </div>
+    <button id="btn07">explore courses <i class="fa-solid fa-arrow-right" style="color: rgb(12, 12, 12);"></i></button>
+
+   </div>
+
+   
+   <div style="display: flex;justify-content: space-around; flex-wrap: wrap;">
+    <div class="firsts">
+        <img src="https://px.pixxo.io/sheryians/nyc/footerLogo_v2.png" alt="" width="400px" height="200px">
+        <p style="font-size: 30px;font-weight: bolder; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Not Your College</p>
+        <div style="display: flex;">
+            <div style="border: 1px solid black; border-radius: 100%;width: 40px; height: 40px;display: flex;justify-content: center;align-items: center;">
+                <i class="fa-brands fa-youtube" style="color: rgb(21, 21, 20);"></i>
+
+            </div>
+            <div style="border: 1px solid black; border-radius: 100%;width: 40px; height: 40px;display: flex;justify-content: center;align-items: center;">
+                <i class="fa-brands fa-instagram" style="color: rgb(21, 21, 20);"></i>
+            </div>
+
+        </div>
+    </div>
+    <div class="sec">
+        <p style="font-size: 30px;font-weight: bolder; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">ABOUT</p>
+        <p>Privacy Policy</p>
+        <P>Terms & Conditions</p>
+
+    </div>
+    <div class="trs">
+        <p style="font-size: 30px;font-weight: bolder; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">COMPANY</p>
+        <P>Discord</p>
+    </div>
+    <div class="prss">
+        <p style="font-size: 30px;font-weight: bolder; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">CONTACT</p>
+        <p>Call Us: 11am - 8pm</p>
+        <p>+91 9993478545</p>
+        <p>hello@notyourcollege.com</p>
+        <p>23-B, Indrapuri Sector C,
+            MP, 462023</p>
+    </div>
+   </div>
+  
+</body>
+</html>
